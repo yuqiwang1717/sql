@@ -14,10 +14,10 @@
     * Open a private window in your browser. Copy and paste the link to your pull request into the address bar. Make sure you can see your pull request properly. This helps the technical facilitator and learning support staff review your submission easily.
 
 Checklist:
-- [ ] Create a branch called `assignment-one`.
-- [ ] Ensure that the repository is public.
-- [ ] Review [the PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
-- [ ] Verify that the link is accessible in a private browser window.
+- [ √] Create a branch called `assignment-one`.
+- [ √] Ensure that the repository is public.
+- [ √] Review [the PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
+- [ √] Verify that the link is accessible in a private browser window.
 
 If you encounter any difficulties or have questions, please don't hesitate to reach out to our team via our Slack. Our Technical Facilitators and Learning Support staff are here to help you navigate any challenges.
 
@@ -204,6 +204,8 @@ Link if you encounter a paywall: https://archive.is/srKHV or https://web.archive
 Consider, for example, concepts of fariness, inequality, social structures, marginalization, intersection of technology and society, etc.
 
 
-```
-Your thoughts...
-```
+What stayed with me most from the article is that database schemas are not neutral plumbing. They actively stipulate what counts as a “real” family. Validation rules that look tidy on paper can silently legislate social life, turning edge cases into errors and forcing people to contort their identities to fit a form. When basic rights hinge on passing those checks, technical choices become social choices.
+
+Building on that, my core view is: data is logical, but people are complex. We rarely anticipate the full range of human arrangements when we design a “logical” structure. Once personhood is compressed into fields, the meaning of those fields—how institutions define “parent,” “guardian,” “spouse,” or even “gender”—drives the story the data can tell. Because different actors hold different definitions, the same reality can be recorded inconsistently, breeding confusion.
+
+Many conclusions require multiple fields to cohere, and the absence of a single attribute can break an otherwise accurate narrative. That’s why i actually think data science is  fundamentally social science, not just analysis. The data is telling a story, yet the story is always thicker than the schema allows. Static categories without time, multiplicity, or uncertainty flatten lives into yes/no boxes that mislead as much as they inform. If the goal is to let data carry richer truths, we need models that accommodate variance without treating it as failure. That means definitions that are explicit and revisitable, relationships that allow multiple roles over time, and humane exception paths that record context instead of faking compliance. Above all, it means recognizing that what we encode is never just storage—it is a claim about the world, and people live with its consequences.
